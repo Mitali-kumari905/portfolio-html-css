@@ -1,0 +1,511 @@
+*{
+    padding: 0px;
+    margin: 0px;
+color: white;
+    /* font-size: 1.2rem; */
+    box-sizing: border-box;
+    font-family: 'dancing script', cursive;
+}
+body{
+        background-color: #000000;
+        overflow-x: hidden;
+        font-size: 30px;
+}
+.nav{
+     position: fixed;   /* Fixes navbar to viewport */
+  top: 0;            /* Stick to top */
+  left: 0;           /* Align to left */
+  width: 100%;       /* Full width */
+  z-index: 999; 
+  background:   #222222;
+      padding-top: 10px;
+      padding-bottom: 10px;
+      flex-wrap: nowrap;
+      font-size: 0.5em;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.nav h2{
+    padding-left: 10px;
+    font-weight: bold;
+    color: transparent;
+    background-image: linear-gradient(-45deg, #ff00ff, #ff004d, #ff6699, #d633ff);
+     /* Clip the background to the text shape */
+    background-clip: text;
+    font-size: 2em; 
+    max-width: 100%;
+    padding-right: 20px;
+    /* margin-right: 30px;   */
+    
+}
+.nav-text{
+    color: white;
+    max-width: 100%;
+    padding-top: 5px;
+    display: flex;
+    padding-right: 40px;
+    background-color: transparent;
+    font-size: 1.5em;
+    font-weight: bolder;
+}
+.nav-text p{
+    padding-right: 40px;
+    background-color: transparent;
+}
+.nav-text p:hover{
+    /* color: #2EC4B6; */
+        color: transparent;
+    background-image: linear-gradient(-45deg, #ff00ff, #ff004d, #ff6699, #d633ff);
+     /* Clip the background to the text shape */
+    background-clip: text;
+    font-size: larger;
+    margin-top: -5px;
+}
+                                  /* NAV BAR ENDS HERE */
+.intro{
+    padding-top: 120px;
+    padding-left: 10px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    font-size: 1em;
+}
+.intro-text{
+    margin-top: -100px;
+    max-width: 800px;
+    z-index: 2;
+    padding-top: 100px;
+    
+}
+.intro-text h1{
+  font-size: 2em;
+  font-weight: bold;
+  color: #FDFFFC;
+  line-height: 69px;
+  letter-spacing: 2px;
+  
+  /* word-spacing: 4px; */
+  
+}
+.intro-text span{
+    font-size: 1em;
+        color: transparent;
+    background-image: linear-gradient(-45deg, #ff00ff, #ff004d, #ff6699, #d633ff);
+    background-clip: text;
+}
+.intro-text p{
+    margin-top: 20px;
+    font-size: 1em;
+    color: #E0E2DB;
+}
+.intro-text a {
+    display: inline-block;
+    margin-top: 50px;
+    color: white;
+    padding: 0.8rem 2rem;
+    background: linear-gradient(-45deg, #ff00ff, #ff004d, #ff6699, #d633ff);
+    border-radius: 30px;
+}
+
+ .intro-text a:hover{
+    display: inline-block;
+    margin-top: 45px;
+    padding: 0.8rem 2rem;
+    /* the gradient will be applied to this padding area */    
+box-shadow: -10px 0 20px #ff00ff,10px 0 20px #d633ff;
+    font-weight: bold;
+}
+                         /* portfolio-image */
+.portfolio-image{
+    position: relative;
+    margin: 5vw 10vh;
+    min-height: 60vh;
+    max-width: 40vw;
+}
+
+.port-image img{
+    border-radius: 50%;
+    height: 400px;
+    border: solid 5px black;
+    box-shadow: -20px 0 70px #ff00ff, 20px 0 70px #d633ff;
+    margin-left: 6px;
+    margin-top: 4px;
+    animation:anti-rotate 17s linear infinite normal;
+}
+.portfolio-icon{
+    position: relative;
+    height: 420px;
+    width: 420px;
+    border-radius: 50%;
+    border:4px dashed  white;
+    animation: rotate 17s linear infinite normal;
+}
+.i-tags{
+    display: flex;
+    border-radius: 50%;
+    justify-content: space-between;
+    align-items:center;
+    height: 100%;
+    width: 100%;
+}
+.i-tags i{
+    font-size: larger;
+    padding: 30px;
+    position: absolute;
+    
+}
+.port-image{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+}
+#laptop{
+    position:absolute;
+    top:-85px;
+    left:50%;
+    transform:translateX(-50%);
+}
+
+#paint{
+    position:absolute;
+    right:-85px;
+    top:50%;
+    transform:translateY(-50%);
+}
+
+#plug{
+    position:absolute;
+    bottom:-85px;
+    left:50%;
+    transform:translateX(-50%);
+}
+
+#astro{
+    position:absolute;
+    left:-85px;
+    top:50%;
+    transform:translateY(-50%);
+}@keyframes rotate{
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}
+@keyframes anti-rotate{
+    from{
+        transform:rotate(360deg);
+    }
+    to{
+        transform:rotate(0deg);
+    }
+}
+                                         /* portfolio image ends here */
+                                         /* about starts */
+.about{
+ text-align: center;
+padding: 50px 20px 50px 20px;
+width: 100%;
+display: flex;
+align-items: center;
+flex-direction: column;
+}
+.title{
+    font-size: 1.5em;
+}   
+.title-line{
+    height: 10px;
+    width: 400px;
+    border-radius: 30%;
+    background: linear-gradient(-45deg, #ff00ff, #ff004d, #ff6699, #d633ff);
+}
+                           
+.about-para-fill{
+    display: flex;
+    font-size: 0.7em;
+}
+
+
+.parah-line{
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.8em;
+}
+.fill p{
+    margin-left: 10px;
+    margin-right: 10px;
+    margin-top: 80px;
+    font-size: larger;
+    font-weight: bold;
+}
+.line1,.line2{
+    height: 15px;
+    width: 40vw;
+    margin: 10px;
+    background-color: #222222;
+    border-radius: 30px;
+    margin-bottom: 30px;
+}
+.fill-color{
+    width: 0%;
+    background:linear-gradient(-45deg, #ff00ff, #ff004d, #ff6699, #d633ff) ;
+    border-radius: 30px;
+        animation: fill 6s ease-in ;
+        animation-fill-mode: forwards;
+        animation-delay: 5s;
+        height: 15px;
+
+}
+@keyframes fill{
+    from{width: 0%;}
+    to{width: 95%;}
+}
+.about-para{
+    margin: 10px;
+    margin-top: 10vmin;
+    margin-right: 50px;
+    margin-left: 30px;
+}
+.about-para p{
+    margin-top: 20px;
+        text-align: justify;
+
+}
+.my-pro-thumb{
+    height: 77vh;
+    display: flex;
+    justify-content: space-around;
+    font-size: 0.8em;
+}
+.thumb img{
+    width: 100%;
+    height: 30vh;
+    opacity: 0.7;
+}
+.amazon,.portfolio{
+    border: 1px solid wheat;
+    margin-top: 25px;
+    width: 35vw;
+    border-top-left-radius: 12%;
+    border-top-right-radius: 12%;
+    overflow: hidden;
+    margin-left: 50px;
+    margin-right: 50px;
+    margin-bottom: 30px;
+    background-color: #0c0c0c;
+}
+.amazon p{
+    margin-left: 10px;
+    margin-top: 20px;
+    font-size: smaller;
+}
+.amazon h1{
+    font-size: 0.9em;
+    margin-left: 10px;
+    margin-top: 20px;
+    color: #ff4d8d
+}
+.amazon a{
+    margin-top: 20px;
+    margin-left: 20px;
+}
+.amazon h2{
+    margin-left: 20px;
+    font-size: 0.8em;
+}
+.portfolio p{
+    margin-left: 10px;
+    margin-top: 20px;
+    font-size: smaller;
+}
+.portfolio h1{
+    font-size: 0.9em;
+    margin-left: 10px;
+    margin-top: 20px;
+    color: #ff4d8d
+}
+
+.box-hov:hover{
+box-shadow: 0 8px 25px rgba(255, 77, 141, 0.7); 
+margin-top: 10px;
+}
+.portfolio a{
+    margin-top: 20px;
+    margin-left: 20px;
+}
+.portfolio h2{
+    margin-left: 20px;
+    font-size: 0.8em;
+}
+                                              /* contact starts */
+.con{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.7em;
+}                                              
+.name{
+    /* text-align: center; */
+    display: flex;
+    flex-direction: column;
+    justify-content:flex-start;
+    width: 45vw;
+    margin-bottom: 30px;
+}
+.name h2{
+    margin-right:20px;
+}
+.name input{
+    background-color: #222222;
+}
+.feedback{
+    height: 200px;
+    background-color: #222222;  
+}
+@media(max-width:425px){
+    body{
+        font-size: 20px;
+    }
+    .nav{
+        flex-wrap: nowrap;
+        flex-direction: row;
+    }
+    .intro{
+        flex-wrap: nowrap;
+        flex-direction: column-reverse;
+        margin-left: 20px;
+        width: 100%;
+    }
+    .intro-text{
+        width: 100%;
+        align-self: center;
+    }
+    .about{
+        margin-left: 30px;
+    }
+    .about-para-fill{
+        flex-direction: column-reverse;
+    }
+            .portfolio-image{
+        margin-bottom: 21vh;
+    }
+    .parah-line{
+        width: 45%;
+    }
+    .fill{
+        display: flex;
+        flex-direction: row;
+        width: 100%;
+        justify-content: space-between;
+    }
+    .amazon p{
+        font-size: small;
+    }
+    .portfolio p{
+        font-size: small;
+    }
+/* 1. Shrink the main container so it fits the screen width */
+    .portfolio-image {
+        margin: 50px auto; 
+        min-height: auto;
+        max-width: 280px; /* Scaled down from 420px */
+    }
+
+    /* 2. Scale the dashed circle */
+    .portfolio-icon {
+        height: 280px; 
+        width: 280px;
+    }
+
+    /* 3. Scale the image and remove the manual margins to keep it centered */
+    .port-image img {
+        height: 260px; /* Scaled down from 400px */
+        margin-left: 0;
+        margin-top: 0;
+    }
+
+    /* 4. Adjust icon positions so they stay on the smaller circle */
+    /* We scale the -85px offset down to roughly -55px */
+    #laptop {
+        top: -55px;
+    }
+
+    #paint {
+        right: -55px;
+    }
+
+    #plug {
+        bottom: -55px;
+    }
+
+    #astro {
+        left: -55px;
+    }
+
+    /* 5. Make the icons slightly smaller to match the new scale */
+    .i-tags i {
+        font-size: 1.2rem;
+        padding: 10px;
+    }
+.title-line{
+    width: 100px;
+}
+}
+@media(min-width:426px) and (max-width:1400px){
+    body{
+        font-size: 25px;
+    }
+        .nav{
+        flex-wrap: nowrap;
+        flex-direction: row;
+    }
+        .intro{
+        flex-wrap: nowrap;
+        flex-direction: column-reverse;
+        margin-left: 20px;
+    }
+        .portfolio-image{
+        margin-bottom: 21vh;
+    }
+
+        .intro-text{
+        width: 100%;
+    }
+    .about{
+        margin-left: 30px;
+    }
+    .about-para-fill{
+        flex-direction: column-reverse;
+    }
+    .parah-line{
+        width: 45%;
+    }
+    .fill{
+        display: flex;
+        flex-direction: row;
+        width: 100%;
+        justify-content: space-between;
+    }
+    .amazon p{
+        font-size: small;
+    }
+    .portfolio p{
+        font-size: small;
+    }
+        .portfolio-image {
+        margin: 10px auto; 
+        }
+            .port-image img {
+        margin-left: 0;
+        margin-top: 0;
+    }
+.title-line{
+    width: 200px;
+}    
+
+}
